@@ -9,7 +9,7 @@ tags:
   - lint
 repo: https://github.com/danyuchn/asd-ste100-skill
 subpath: .
-version: 0.4.0
+version: 0.4.1
 install_cmd: npx skills add danyuchn/asd-ste100-skill
 requires:
   - Python（可选，用于运行 ste-lint.py）

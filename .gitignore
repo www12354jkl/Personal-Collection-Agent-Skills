@@ -4,8 +4,9 @@
 # Claudian local plugin settings and environment variables
 .claudian/
 
-# Temporary clone / download folders
+# Temporary clone / download folders and local MCP artifacts
 _tmp_*/
+.playwright-mcp/
 
 # OS generated files
 .DS_Store

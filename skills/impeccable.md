@@ -11,8 +11,8 @@ tags:
   - lint
 repo: https://github.com/pbakaus/impeccable
 subpath: .agents/skills/impeccable
-ref: b49177d32788f2dc585c42831d845dacf1ebed2c
-version: 4.10.0
+ref: 1ca3ca27274107e6e129228a6dc32b67dcc833d3
+version: 4.13.1
 install_cmd: npx impeccable install
 requires:
   - Node.js >= 18.19.0 (仅 npx 安装/CLI 时需要；Skill 运行使用内置或首次下载的二进制引擎)

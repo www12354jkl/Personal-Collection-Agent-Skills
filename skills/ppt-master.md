@@ -11,8 +11,8 @@ tags:
   - python
 repo: https://github.com/hugohe3/ppt-master
 subpath: skills/ppt-master
-ref: d8f704bc8c1552d53a8769b55d1eecd22c782042
-version: 6.10.0
+ref: bb99adb650d0f99802ca0b2cd41749e5c57f38da
+version: 6.10.1
 install_cmd: npx skills add hugohe3/ppt-master
 requires:
   - Python 3.10 - 3.14
